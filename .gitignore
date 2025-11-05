@@ -1,0 +1,30 @@
+####################### .gitignore || 100_days_of_python #######################
+
+# UNCOMPLETED PROJECTS (added here on 8-2-23)
+day_49/
+day_51/
+day_65/
+
+# VS Code Settings
+.vscode/
+
+# Code for Quick Testing
+testing.py
+tempCodeRunnerFile.py
+
+# Cached Files
+__pycache__/
+.cache-dakotabb1
+
+# Apple Desktop Services Store File
+.DS_Store
+
+# Python Virtual Enviornment Files/Folders
+Pipfile
+venv/
+
+# Local Data Files (high scores, etc.)
+high_score.txt
+data.txt
+data.json
+PRIVATE/
